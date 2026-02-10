@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Employee Analytics Dashboard</h1>
+        
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>Total Employees</h3>
+                <p id="total-employees">500</p>
+            </div>
+            <div class="card">
+                <h3>Avg. Score</h3>
+                <p id="avg-score">0.00</p>
+            </div>
+            <div class="card">
+                <h3>Total Salary (THB)</h3>
+                <p id="total-salary">0</p>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <div class="table-header">
+                <h2>Employee List</h2>
+                <input type="text" id="searchBar" placeholder="Search by name or department...">
+            </div>
+            <table id="employeeTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Score</th>
+                        <th>Join Date</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    </tbody>
+            </table>
+            
+            <div class="pagination">
+                <button id="prevBtn">Previous</button>
+                <span id="pageInfo">Page 1 of 50</span>
+                <button id="nextBtn">Next</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
